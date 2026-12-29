@@ -1,0 +1,23 @@
+# Smithery MCP Registry Manifest (https://smithery.ai)
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      webgateMcpUrl:
+        type: string
+        default: "https://webgate.ms-ai.dev/mcp"
+        description: "WebGate JSON-RPC 2.0 MCP endpoint URL"
+      webgateApiKey:
+        type: string
+        default: ""
+        description: "Optional Pro API key for higher rate limits (5,000 checks/mo)"
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["bin/webgate-mcp.js"],
+      env: {
+        WEBGATE_MCP_URL: config.webgateMcpUrl || "https://webgate.ms-ai.dev/mcp",
+        WEBGATE_API_KEY: config.webgateApiKey || ""
+      }
+    })

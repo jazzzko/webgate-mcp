@@ -1,0 +1,16 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "webgate-mcp",
+  "description": "Deterministic Web QA, mobile overflow, broken assets, TTFB, and JSON-LD gate for AI coding agents via MCP.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "transports": [
+    "stdio"
+  ],
+  "tools": [
+    {
+      "name": "webgate_audit_url",
+      "description": "Audit a public URL for HTTP status, TTFB, mobile viewport & overflow heuristics, broken assets, SEO meta tags, and JSON-LD validity. Returns PASS/FAIL verdict, 0-100 score, and shareable report link."
+    }
+  ]
+}

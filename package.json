@@ -1,0 +1,27 @@
+{
+  "name": "webgate-mcp",
+  "version": "1.0.0",
+  "description": "Deterministic Web QA & Mobile Overflow Gate MCP client for AI coding agents",
+  "license": "MIT",
+  "bin": {
+    "webgate-mcp": "./bin/webgate-mcp.js"
+  },
+  "files": [
+    "bin/webgate-mcp.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "web-qa",
+    "cursor",
+    "claude-code",
+    "windsurf",
+    "overflow",
+    "seo",
+    "json-ld"
+  ]
+}
